@@ -1,2 +1,2 @@
 # Vehicle
-Ini project buat tracking gudang/showroom jual beli motor
+Ini project buat tracking penjualan internal showroom kendaraan
