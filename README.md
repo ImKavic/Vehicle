@@ -1,2 +1,2 @@
 # Vehicle
-Ini project buat kendaraan Della
+Ini project buat tracking gudang/showroom jual beli motor
